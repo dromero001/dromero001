@@ -1,0 +1,26 @@
+### Hi, I'm David Romero 👋
+
+Software developer (Java, Kotlin). I care about software that stays correct under pressure: money that never goes out of
+balance, decisions written down, tests first, and architecture whose boundaries are enforced by the build. I also
+build with AI agents — and measure what they actually contribute.
+
+#### Featured projects
+
+| Project | What it shows |
+|---|---|
+| [**SEPA Ledger**](https://github.com/dromero001/sepa-ledger) | Desktop banking app (Kotlin, Compose Desktop): double-entry append-only ledger, SEPA credit transfers, ISO 20022 pain.001 validated against the official XSD, idempotency, audit log, hexagonal modules guarded by architecture tests, installers for Windows, macOS and Linux. Optional, provider-neutral AI assistant that only suggests. |
+| [**claude-code-skills**](https://github.com/dromero001/claude-code-skills) | A development kit for AI coding agents: skills for planning, test-first work and reviews, a hexagonal-architecture checker, an MCP server for project knowledge, and an evaluation harness that measures whether each skill really helps — results published as measured, including the negative ones. |
+| [**flight-aggregator**](https://github.com/dromero001/flight-aggregator) | Flight aggregation and caching system: three legacy GDS formats (JSON, XML, CSV) ingested, deduplicated and priced, keyset-paginated search API, metrics and a real-time dashboard. Hexagonal, Java/Spring. |
+| [**ListaCompra**](https://github.com/dromero001/ListaCompra) | Family grocery app for Android: a handwritten list from a photo, shopping mode, AI-read receipts, price history, offline-first sync. |
+| [**RetroColeccion**](https://github.com/dromero001/RetroColeccion) | Android app to catalogue a physical retro game collection: photos, condition, market value, statistics. Kotlin + Jetpack Compose. |
+| [**PintaMundo**](https://github.com/dromero001/PintaMundo) | Colouring app for kids (Android, tablet-first): tap-to-fill zones, 1,000 drawings, age profiles, photo to line art — all on the device. |
+
+#### How I work
+
+- **Design first, in writing**: a design document and ADRs before code; a glossary so code, UI and docs use the same words.
+- **Test-first**, one behaviour at a time; architecture rules as tests, not as conventions.
+- **AI agents with guard rails**: they plan, implement and review in small steps, and every claim they make is
+  checked against the code, the tests or a measurement.
+
+<sub>🇪🇸 Desarrollador de software (Java, Kotlin). Proyectos con diseño escrito, decisiones de arquitectura, pruebas primero y
+agentes de IA medidos. Los proyectos en Kotlin tienen un `LEEME.md` en español.</sub>
