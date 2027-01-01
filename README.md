@@ -21,6 +21,7 @@ build with AI agents — and measure what they actually contribute.
 | [**ListaCompra**](https://github.com/dromero001/ListaCompra) | Family grocery app for Android: a handwritten list from a photo, shopping mode, AI-read receipts, price history, offline-first sync. |
 | [**RetroColeccion**](https://github.com/dromero001/RetroColeccion) | Android app to catalogue a physical retro game collection: photos, condition, market value, statistics. Kotlin + Jetpack Compose. |
 | [**PintaMundo**](https://github.com/dromero001/PintaMundo) | Colouring app for kids (Android, tablet-first): tap-to-fill zones, 1,000 drawings, age profiles, photo to line art — all on the device. |
+| [**Bingo de las Rimas**](https://github.com/dromero001/BingoRimas) | Bingo caller for Android with a Spanish rhyme for every number. One phone hosts the game and up to 60 people play from their own browser over Wi-Fi: no internet, no accounts, nothing to install. Tested with several browsers playing together against the server inside the APK. |
 
 #### How I work
 
